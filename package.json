@@ -1,0 +1,14 @@
+{
+  "name": "mbsecure",
+  "private": true,
+  "scripts": {
+    "lint": "eslint assets/js --max-warnings 412 && stylelint \"{assets/css,Peil}/*.css\" --max-warnings 7"
+  },
+  "devDependencies": {
+    "@stylistic/stylelint-plugin": "^6.0.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard": "^41.1.0"
+  }
+}

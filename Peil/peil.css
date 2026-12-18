@@ -1,0 +1,24 @@
+@font-face{font-family:"Peil Archivo";font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap;src:url("fonts/archivo.woff2") format("woff2")}
+@font-face{font-family:"Peil Serif";font-weight:400;font-stretch:normal;font-style:normal;font-display:swap;src:url("fonts/sourceserif4.woff2") format("woff2")}
+@font-face{font-family:"Peil Mono";font-weight:500;font-stretch:normal;font-style:normal;font-display:swap;src:url("fonts/ibmplexmono.woff2") format("woff2")}
+:root {
+	color-scheme:light dark;
+	--pg-paper:light-dark(#F8F6EE,#0E2330);
+	--pg-ink:light-dark(#102738,#F7F5E9);
+	--pg-dim:light-dark(#435969,#B1C6CB);
+	--pg-line:light-dark(#B5C4BE,#45606A);
+	--pg-bound:light-dark(#647982,#829FA7);
+	--pg-mist:light-dark(#EBEDE6,#1B3645);
+	--pg-blue:light-dark(#164BBC,#90B8FF);
+	--pg-plate:light-dark(#164BBC,#2456BD);
+	--pg-chalk:light-dark(#FFFEF7,#FFFEF7);
+	--pg-signal:light-dark(#FF6736,#FF8153);
+	--pg-black:light-dark(#071D29,#071D29);
+	--pg-wash:light-dark(#FCE2D0,#3D302B);
+	--pg-focus:light-dark(#164BBC,#A0C6FF);
+	--pg-head:"Peil Archivo","Helvetica Neue",arial,sans-serif;
+	--pg-text:"Peil Serif",georgia,serif;
+	--pg-code:"Peil Mono",menlo,consolas,monospace;
+	--pg-gutter:clamp(16px,5%,72px);
+	--pg-cut:11px;
+}
