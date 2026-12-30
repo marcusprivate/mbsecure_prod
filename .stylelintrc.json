@@ -1,0 +1,70 @@
+{
+  "extends": [
+    "stylelint-config-standard"
+  ],
+  "rules": {
+    "selector-class-pattern": null,
+    "no-descending-specificity": null,
+    "declaration-empty-line-before": null,
+    "custom-property-empty-line-before": null,
+    "comment-empty-line-before": null,
+    "rule-empty-line-before": null,
+    "at-rule-empty-line-before": null,
+    "declaration-block-no-duplicate-properties": [
+      true,
+      {
+        "ignore": [
+          "consecutive-duplicates-with-different-values"
+        ]
+      }
+    ],
+    "color-function-notation": "legacy",
+    "alpha-value-notation": "number",
+    "selector-not-notation": "simple",
+    "media-feature-range-notation": "prefix",
+    "import-notation": "string",
+    "font-family-name-quotes": "always-unless-keyword",
+    "property-no-vendor-prefix": [
+      true,
+      {
+        "ignoreProperties": [
+          "appearance",
+          "backdrop-filter",
+          "overflow-scrolling",
+          "tap-highlight-color",
+          "text-size-adjust",
+          "font-smoothing"
+        ]
+      }
+    ],
+    "value-no-vendor-prefix": [
+      true,
+      {
+        "ignoreValues": [
+          "grab",
+          "grabbing"
+        ]
+      }
+    ],
+    "selector-no-vendor-prefix": true,
+    "length-zero-no-unit": true,
+    "shorthand-property-no-redundant-values": true,
+    "declaration-block-no-redundant-longhand-properties": null,
+    "no-duplicate-selectors": [
+      true,
+      {
+        "severity": "warning"
+      }
+    ],
+    "@stylistic/indentation": "tab"
+  },
+  "ignoreFiles": [
+    "**/*.min.css",
+    "assets/css/fontawesome-all.min.css",
+    "assets/css/glightbox.min.css",
+    "assets/css/prism*.css"
+  ],
+  "plugins": [
+    "@stylistic/stylelint-plugin"
+  ]
+}

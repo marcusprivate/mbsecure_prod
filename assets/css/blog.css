@@ -1,0 +1,73 @@
+.blog-index{padding-top:0}
+.blog-card{padding:clamp(1.7rem,3.2vw,3rem) 0;border-bottom:1px solid var(--pg-bound)}
+.blog-card-content{display:grid;grid-template-columns:24% minmax(0,1fr);gap:.8rem 2%}
+.blog-card-content>:not(.blog-meta){grid-column:2}
+.blog-meta{font:500 1rem/1.5 var(--pg-code);color:var(--pg-dim);padding-top:.3em}
+.blog-card h2{font-size:clamp(1.6rem,2.7vw,2.45rem);max-width:45rem}
+.blog-card h2 a{color:inherit;text-decoration:none}
+.blog-card h2 a:hover{color:var(--pg-blue);text-decoration:underline}
+.read-more,.blog-rss-link,.blog-pagination>*{display:inline-flex;align-items:center;min-height:44px;font-weight:630;gap:.6em;justify-self:start}
+.blog-rss-link svg{width:1em;fill:currentcolor}
+.blog-pagination,.blog-post-nav{display:flex;flex-wrap:wrap;gap:1rem;margin:2rem 0 1rem}
+.blog-pagination>*{min-width:44px;justify-content:center}
+.blog-pagination .current{border-bottom:5px solid var(--pg-signal)}
+.blog-post{overflow-wrap:anywhere;border-bottom:2px solid;padding:clamp(32px,5vw,72px) 0 2rem}
+.blog-post>.container{max-width:54rem;margin:auto}
+.blog-post-header{text-align:center;padding-bottom:clamp(24px,4vw,60px)}
+.blog-post-header .blog-meta::before,.featured .blog-meta::before{content:"";display:inline-block;width:24px;border-top:4px solid var(--pg-signal);vertical-align:middle;margin-right:.65rem}
+.blog-post h1{font-size:clamp(2rem,4.7vw,4.25rem);line-height:1.04;text-wrap:balance}
+.blog-post-content{display:flow-root;font:400 1.25rem/1.65 var(--pg-text)}
+.blog-post-content p{max-width:none;font:inherit;margin:0 0 1.25rem}
+.blog-post-content .lead{font-size:1.12em;line-height:1.5}
+.blog-post-content :is(h2,h3,h4){font-family:var(--pg-head);line-height:1.13;text-wrap:balance;margin:1.6em 0 .55em}
+.blog-post-content h2{font-size:clamp(1.65rem,2.6vw,2.06rem)}
+.blog-post-content ul{padding-left:1.25em}
+.blog-post-content li{margin:.45em 0}
+.blog-post-content li::marker{color:var(--pg-blue)}
+blockquote,.blog-update-notice{margin:1.6rem 0;padding:1.2em;background:var(--pg-mist);border-left:4px solid var(--pg-blue)}
+:is(blockquote,.blog-update-notice)>p:last-child{margin:0}
+figure{margin:2rem auto;width:fit-content;max-width:100%}
+picture,.glightbox{display:block}
+.blog-image{display:block;max-width:100%;height:auto;margin:auto;background:#fff}
+figcaption{font:500 1rem/1.5 var(--pg-head);color:var(--pg-dim);margin-top:.65rem}
+.glightbox{cursor:zoom-in}
+/* GLightbox reserves the scrollbar with a body margin. Center the page inside it. */
+@media(min-width:89rem){
+	body.gscrollbar-fixer{max-width:none}
+	body.gscrollbar-fixer>:is(header,main,footer){max-width:79rem;margin-inline:auto}
+}
+.gslide-image img{background:#fff}
+.glightbox-container .gbtn{min-width:44px;min-height:44px}
+@media (prefers-reduced-motion:reduce){
+	.glightbox-container,.glightbox-container *{animation-duration:0s!important;transition-duration:0s!important}
+}
+.glightbox-container .gbtn.glightbox-button-hidden{display:none}
+/* The viewer parks its arrows offscreen on narrow screens but still tabs to them. */
+@media(max-width:768px){
+	.glightbox-container :is(.gnext,.gprev):focus{top:45%}
+}
+.glightbox-container .gbtn:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 8px #102738}
+@media(min-width:54rem){
+	.float-left,.float-right{width:50%;margin-top:.3em;margin-bottom:1em}
+	.float-left{float:left;margin-right:1.5em}
+	.float-right{float:right;margin-left:1.5em}
+	.blog-post-content>figure:not([class]),.figures-row{clear:both}
+	.figures-row{display:flex;align-items:start;gap:1.25rem}
+	.figures-row figure{flex:1;min-width:0}
+}
+.blog-post-content code{font:500 .84em/1.55 var(--pg-code)}
+:not(pre)>code{background:var(--pg-mist);padding:.08em .2em}
+.blog-post-content pre[class*="language-"]{clear:both;max-width:100%;overflow:auto;background:#0e2330;color:#f7f5e9;font:500 .95rem/1.55 var(--pg-code);margin:1.6rem 0}
+.blog-post-content pre code{display:block;font:inherit;color:inherit}
+.blog-post-content pre[class*="language-"],.blog-post-content pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.blog-post-nav{border-top:1px solid var(--pg-bound);padding-top:2rem;justify-content:space-between}
+.blog-post-nav a{max-width:46%;font-size:1.1rem;font-weight:620}
+.blog-post-nav .next{margin-left:auto;text-align:right}
+@media(max-width:760px){
+	.blog-card-content{display:block}
+	.blog-card h2{margin:.5em 0}
+	.blog-post-content{font-size:1.125rem}
+	.blog-post-nav a{max-width:100%}
+	.blog-card .read-more{margin-top:.5rem}
+	.blog-post-header{text-align:left}
+}

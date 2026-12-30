@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.mbsecure.nl/</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/</loc></url>
+  <url><loc>https://www.mbsecure.nl/services/</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2018/03/volatility-proxies-and-network-traffic.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2018/06/hunting-with-ja3.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2018/12/tahiti-threat-hunting-methodology.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2018/7/bypass-client-side-generated-http-security-headers.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2018/9/opsec-for-blue-teams-part-1.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2018/9/opsec-for-blue-teams-part-2.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2018/9/opsec-for-blue-teams-part-3.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2019/10/how-to-integrate-eql-into-your-tooling.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2019/12/kql-cheat-sheet.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2019/5/dettact-mapping-your-blue-team-to-mitre-attack.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/2020/4/the-sources-for-hunts-and-how-to-prioritise.html</loc></url>
+  <url><loc>https://www.mbsecure.nl/blog/page/2/</loc></url>
+</urlset>

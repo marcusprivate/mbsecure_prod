@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+snapshots/
+.sarif/
+node_modules/
+.venv/
+.pytest_cache/
+test-results/
+playwright-report/
+
+# Local maintenance and archived test instructions
+/AGENTS.md
+/scripts/deploy.sh
+/scripts/download-sarif.sh
+/run_tests.py
+/tests/README.md
+
+# Private originals and recovery files
+/.private/
+*.bundle
+/mbsecure-local.tar.gz
